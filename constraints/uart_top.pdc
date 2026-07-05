@@ -1,0 +1,12 @@
+# uart_top.pdc
+#
+# Physical (I/O) constraints template for Libero SoC's PDC flow.
+# Pin locations and I/O standards are board- and device-specific, so the
+# lines below are commented out -- uncomment and edit them to match your
+# target board, or set the same assignments interactively in the Libero
+# "I/O Editor" / "Die Package Editor".
+#
+# set_io -port_name clk        -pin_name <PIN> -DIRECTION INPUT  -IOSTD LVCMOS33
+# set_io -port_name rst_n      -pin_name <PIN> -DIRECTION INPUT  -IOSTD LVCMOS33
+# set_io -port_name rx_serial  -pin_name <PIN> -DIRECTION INPUT  -IOSTD LVCMOS33
+# set_io -port_name tx_serial  -pin_name <PIN> -DIRECTION OUTPUT -IOSTD LVCMOS33
